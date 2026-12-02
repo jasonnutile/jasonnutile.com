@@ -69,6 +69,23 @@ nav a{text-decoration:none;color:var(--muted);white-space:nowrap}
 .type.nu{background:#111;border:1px solid var(--line)}
 .type.nu .t1{font-family:var(--font-head);font-weight:600;font-size:clamp(1.1rem,.8rem + 1vw,1.6rem);line-height:1.15}
 
+.rates{padding:0 0 clamp(4rem,9vw,7rem)}
+.rates .wrap{max-width:1120px}
+.rates h2{font-family:var(--font-head);font-weight:600;font-size:clamp(1.75rem,1.3rem + 1.6vw,2.5rem);letter-spacing:-.01em;line-height:1.1;margin:0 0 .5rem}
+.rates .sub{color:var(--muted);margin:0 0 2rem;max-width:60ch}
+.rate-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(.75rem,2vw,1.5rem)}
+.rate-grid li{border:1px solid var(--line);padding:1.4rem 1.25rem;display:flex;flex-direction:column;background:#0b0b0b}
+.rate-grid h3{font-size:1rem;font-weight:600;margin:0 0 .9rem;line-height:1.3}
+.rate-grid .price{font-family:var(--font-head);font-weight:600;font-size:1.5rem;white-space:nowrap;line-height:1;color:#fff}
+.rate-grid .unit{font-size:.8125rem;color:var(--dim);margin:.35rem 0 1rem}
+.rate-grid p{font-size:.875rem;color:var(--muted);margin:0;line-height:1.5}
+.rate-grid li.feat{border-color:var(--gold)}
+.rate-grid li.feat .tag{font-size:.6875rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:.6rem}
+.rates .fine{font-size:.8125rem;color:var(--dim);margin:1.25rem 0 0}
+.rates .fine a{color:#fff}
+@media (max-width:980px){.rate-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:520px){.rate-grid{grid-template-columns:1fr}}
+
 footer{padding:2rem 0 2.5rem;text-align:center;font-size:.8125rem;color:var(--muted)}
 footer .social{display:flex;justify-content:center;gap:1.25rem;margin-bottom:1rem}
 footer .social a{display:inline-grid;place-items:center;width:44px;height:44px;color:#fff;text-decoration:none}
@@ -83,6 +100,7 @@ footer .social svg{width:20px;height:20px}
     <nav aria-label="Primary"><ul>
       <li class="opt"><a href="#work">Work</a></li>
       <li><a href="brand-story.html">Brand story</a></li>
+      <li class="opt"><a href="#rates">Rates</a></li>
       <li><a href="Jason-Nutile-Resume-Brand-Content-Director.pdf" download>Resume</a></li>
       <li class="opt"><a href="mailto:jasonnutile@gmail.com">Contact</a></li>
     </ul></nav>
@@ -130,6 +148,20 @@ footer .social svg{width:20px;height:20px}
       <li><div class="card" role="group" aria-label="Sony Pictures Television, Wheel of Fortune and Jeopardy! promos, 1999 to 2002"><div class="type tv"><div class="t1">Wheel of Fortune</div><div class="t2">Jeopardy!</div><div class="t3">Sony · Weekly promos · 1999–2002</div></div></div></li>
       <li><a href="https://NuMarketingPartners.com" target="_blank" rel="noopener"><div class="type nu"><div class="t1">Nu Marketing<br>Partners</div><div class="t3">Founder · 2026</div></div><div class="lbl"><b>Nu Marketing Partners</b><span>Brand, demo sites and AI assistants for local businesses</span></div></a></li>
     </ul>
+  </div>
+</section>
+
+<section class="rates" id="rates" aria-labelledby="rates-h">
+  <div class="wrap">
+    <h2 id="rates-h">Contract day rates</h2>
+    <p class="sub">Available for contract, project and part-time brand and content leadership. Remote on Pacific time or on-site in Southern California.</p>
+    <ul class="rate-grid">
+      <li><h3>Hands-on brand &amp; content</h3><div class="price">$1,000</div><div class="unit">per day · $125/hr</div><p>Scripts, promos, brand copy, video and content production.</p></li>
+      <li class="feat"><div class="tag">Best fit for most teams</div><h3>Brand &amp; content lead</h3><div class="price">$1,200–1,400</div><div class="unit">per day · $150–175/hr</div><p>Strategy, editorial direction, team and agency leadership, executive presentations.</p></li>
+      <li><h3>Part-time retainer</h3><div class="price">From $10,000</div><div class="unit">per month · 2 days a week</div><p>An embedded brand and content lead for an ongoing program.</p></li>
+      <li><h3>Defined projects</h3><div class="price">Flat fee</div><div class="unit">quoted per scope</div><p>Rebrands, brand platforms, style guides, content strategies and launches.</p></li>
+    </ul>
+    <p class="fine">Day rates are based on an 8-hour day, billed directly (1099). <a href="mailto:jasonnutile@gmail.com?subject=Contract%20project">Email me</a> to talk scope and availability.</p>
   </div>
 </section>
 </main>
