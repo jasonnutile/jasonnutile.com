@@ -156,6 +156,24 @@ nav a:hover{color:var(--ink)}
 .contact .btn-primary{margin-top:1.5rem}
 .contact footer{margin-top:clamp(3rem,7vw,5rem);padding-top:1.5rem;border-top:1px solid rgba(238,241,245,.18);font-size:var(--text-xs);color:var(--on-navy-muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
 @media (max-width:860px){.contact .row{grid-template-columns:1fr}}
+
+.section-head p.eyebrow{color:var(--accent)}
+/* recognition */
+.recog{padding:clamp(4rem,9vw,7rem) 0;border-top:1px solid var(--line)}
+.award{display:grid;grid-template-columns:auto 1fr;gap:clamp(1.75rem,5vw,4rem);align-items:center;background:var(--navy);color:var(--on-navy);border-radius:var(--radius);padding:clamp(1.75rem,5vw,3.5rem)}
+.seal{width:clamp(150px,18vw,210px);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;text-align:center;background:radial-gradient(circle at 35% 30%,#E7C97A,#B88A2E 60%,#8C6620);color:#1B1606;box-shadow:inset 0 0 0 6px rgba(255,255,255,.22),inset 0 0 0 9px rgba(140,102,32,.6),0 18px 40px -16px rgba(0,0,0,.55)}
+.seal span{display:block;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;font-weight:700}
+.seal strong{display:block;font-family:var(--font-display);font-weight:400;font-size:clamp(2.5rem,1.8rem + 2.4vw,3.75rem);line-height:.95;margin:.2rem 0}
+.award .eyebrow{color:#E7C97A}
+.award h3{font-family:var(--font-display);font-weight:400;font-size:var(--text-xl);line-height:1.08;margin:0 0 .75rem;color:#fff}
+.award .meta{font-size:var(--text-sm);color:var(--on-navy-muted);letter-spacing:.04em;margin-bottom:1rem}
+.award p{color:var(--on-navy);max-width:58ch}
+.award a.more{font-size:var(--text-sm);font-weight:600;color:#fff;text-decoration:none;border-bottom:1px solid #E7C97A;padding-bottom:2px}
+.also{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem 2.5rem;margin-top:clamp(2rem,4vw,3rem)}
+.also div{border-top:1px solid var(--line);padding-top:1rem}
+.also b{display:block;font-size:var(--text-xs);letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:.4rem}
+.also p{color:var(--muted);font-size:var(--text-sm);margin:0;max-width:52ch}
+@media (max-width:760px){.award{grid-template-columns:1fr}.also{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -165,6 +183,7 @@ nav a:hover{color:var(--ink)}
     <a class="brand" href="#top" aria-label="Jason Nutile, home">Jason Nutile</a>
     <nav aria-label="Primary"><ul>
       <li><a href="#work">Work</a></li>
+      <li><a href="#recognition">Recognition</a></li>
       <li><a href="#approach">Approach</a></li>
       <li><a href="#experience">Experience</a></li>
       <li><a href="#contact">Contact</a></li>
@@ -306,6 +325,26 @@ nav a:hover{color:var(--ink)}
         <img src="img/dbl-partners.webp" width="1400" height="787" alt="Brand partner logos including Domino's, Universal, Dunkin' and Sandals" decoding="async">
         <div class="cap"><strong>Branded content partners</strong><span>Sponsored content and commerce programming with brands including Sandals and MorningSave.com.</span></div>
       </a>
+    </div>
+  </div>
+</section>
+
+<section class="recog" id="recognition" aria-labelledby="recog-h">
+  <div class="wrap">
+    <div class="section-head"><div><p class="eyebrow">Recognition</p><h2 id="recog-h">Award-winning copy</h2></div><p>The craft behind everything else on this page: finding the line that makes people want to watch.</p></div>
+    <article class="award">
+      <div class="seal" role="img" aria-label="Promax Gold award seal"><div><span>Promax</span><strong>Gold</strong><span>Copywriting</span></div></div>
+      <div>
+        <p class="eyebrow">Promax Gold Award · Copywriting</p>
+        <h3>FOX “Online You” radio spot</h3>
+        <p class="meta">Fox Broadcasting Company · Radio · TRT :60 · Writer</p>
+        <p>My first Gold Promax Award for copywriting, won for a 60-second radio spot written during my 14 years writing, producing and editing FOX’s nightly prime-time radio and streaming promos, while FOX was the number one network with viewers <span style="white-space:nowrap">18–49</span>.</p>
+        <a class="more" href="https://jason-nutile.format.com/fox-broadcasting-company" target="_blank" rel="noopener">Read the winning script</a>
+      </div>
+    </article>
+    <div class="also">
+      <div><b>Client praise</b><p>Hilton Supply Management executives called my custom video pitch the best customized presentation they had seen, and Xclusive Services won the business.</p></div>
+      <div><b>Shared by talent</b><p>Oprah Winfrey and Mariah Carey shared posts I wrote for The T.D. Jakes Show ahead of its premiere.</p></div>
     </div>
   </div>
 </section>
