@@ -115,6 +115,10 @@ nav a:hover{color:var(--ink)}
 .tile{grid-column:span 4;text-decoration:none;display:block}
 .tile.wide{grid-column:span 8}
 .tile.half{grid-column:span 6}
+.food-card{aspect-ratio:16/10;border-radius:var(--radius);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:1.25rem;background:radial-gradient(circle at 30% 30%,#3a1a0c 0,#120805 75%);border:1px solid rgba(231,201,122,.25);transition:transform .35s ease}
+.tile:hover .food-card{transform:translateY(-3px)}
+.food-card span{font-family:var(--font-head);font-weight:700;font-size:clamp(1.05rem,.8rem + 1vw,1.5rem);line-height:1.2;color:#E7C97A}
+.food-card small{margin-top:.8rem;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:#cbbfae}
 .tile img{border-radius:var(--radius);width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .35s ease}
 .tile:hover img{transform:translateY(-3px)}
 .tile .cap{margin-top:.85rem}
@@ -332,19 +336,23 @@ nav a:hover{color:var(--ink)}
     <div class="grid-work">
       <a class="tile wide" href="https://jason-nutile.format.com/fathom-entertainment" target="_blank" rel="noopener">
         <img src="img/fathom-holiday.webp" width="1200" height="675" alt="Fathom Events 'Holiday Hints 2020 Edition' sweater-pattern title card" decoding="async">
-        <div class="cap"><strong>Fathom Events · Reopening cinemas</strong><span>Trailers, social and newsletters that invited audiences back to theaters in 2020–21.</span></div>
+        <div class="cap"><strong>Fathom Events · Reopening cinemas</strong><span>Trailers, social and newsletters that invited audiences back to theaters in 2020–21, including a Morgan Freeman “Share the Magic… Again” trailer and a newsletter to 485,000 subscribers that sold a record 7,540 tickets.</span></div>
       </a>
       <a class="tile" href="https://jason-nutile.format.com/credit-union-of-colorado" target="_blank" rel="noopener">
         <img src="img/visa-blog.webp" width="900" height="1030" alt="Blog article: Meet Quinn, a CUofCO Visa Signature cardholder" decoding="async">
         <div class="cap"><strong>Visa Signature launch</strong><span>I wrote every asset in one voice; 800 new cardholders and 1,200 upgrades in eight months.</span></div>
       </a>
-      <a class="tile half" href="https://jason-nutile.format.com/sling-tv" target="_blank" rel="noopener">
+      <a class="tile" href="https://jason-nutile.format.com/sling-tv" target="_blank" rel="noopener">
         <img src="img/sling-football.webp" width="1400" height="874" alt="Sling TV in-app message: It's time to set up your lineup for college football" decoding="async">
         <div class="cap"><strong>Sling TV · Programming-led campaigns</strong><span>Built around the shows subscribers already loved; a college football campaign converted 21% of 950,000 targeted subscribers.</span></div>
       </a>
-      <a class="tile half" href="https://jason-nutile.format.com/tegna" target="_blank" rel="noopener">
+      <a class="tile" href="https://jason-nutile.format.com/tegna" target="_blank" rel="noopener">
         <img src="img/dbl-partners.webp" width="1400" height="787" alt="Brand partner logos including Domino's, Universal, Dunkin' and Sandals" decoding="async">
         <div class="cap"><strong>Branded content partners</strong><span>Sponsor stories built to fit the show’s voice, with brands including Sandals and MorningSave.com.</span></div>
+      </a>
+      <a class="tile" href="https://jason-nutile.format.com/food-marketing-campaigns" target="_blank" rel="noopener">
+        <div class="food-card" role="img" aria-label="Food brand radio spots for Domino's, Dunkin' and NatureBox"><span>Domino’s · Dunkin’ · NatureBox</span><small>Radio · Spotify · Live reads</small></div>
+        <div class="cap"><strong>Food brand voices</strong><span>Freelance radio and Spotify spots written and produced in each brand’s voice, plus live-read copy points for Marc Maron’s WTF podcast.</span></div>
       </a>
     </div>
   </div>
