@@ -412,13 +412,13 @@ nav a:hover{color:var(--ink)}
   var dts=document.querySelectorAll('.stats dt');
   if(!dts.length||!('IntersectionObserver' in window))return;
   if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
-  var D='0123456789',L='ABCDEFGHIJKLMNOPQRSTUVWXYZ',l=L.toLowerCase();
+  var D='0123456789',L='ABCDEFGHIJKLMNOPQRSTUVWXYZ',l='abcdefhiklmnorstuvwxz';
   dts.forEach(function(dt){
     var txt=dt.textContent;dt.setAttribute('aria-label',txt);
     var vis=document.createElement('span');vis.setAttribute('aria-hidden','true');
     var n=0;
     for(var i=0;i<txt.length;i++){
-      var c=txt[i],pool=D.indexOf(c)>-1?D:L.indexOf(c)>-1?L:l.indexOf(c)>-1?l:null;
+      var c=txt[i],pool=D.indexOf(c)>-1?D:L.indexOf(c)>-1?L:/[a-z]/.test(c)?l:null;
       if(!pool){var t=document.createElement('span');t.textContent=c;vis.appendChild(t);continue;}
       var reel=document.createElement('span');reel.className='reel';
       var sz=document.createElement('span');sz.className='sizer';sz.textContent=c;reel.appendChild(sz);
