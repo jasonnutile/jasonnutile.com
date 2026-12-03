@@ -79,11 +79,16 @@ nav a:hover{color:var(--ink)}
 @media (max-width:860px){.thesis .wrap{grid-template-columns:1fr}}
 
 /* stats */
-.stats{background:var(--navy);color:var(--on-navy);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:clamp(3rem,6vw,4.5rem) 0}
+.stats{background:#fff;color:#000;padding:clamp(3rem,6vw,4.5rem) 0}
 .stats dl{display:grid;grid-template-columns:repeat(6,1fr);gap:2rem 1.5rem;margin:0}
-.stats div{border-top:1px solid var(--line);padding-top:1rem}
-.stats dt{font-family:var(--font-display);font-weight:600;font-size:clamp(2rem,1.5rem + 1.8vw,3rem);line-height:1;margin-bottom:.5rem;color:#fff}
-.stats dd{margin:0;font-size:var(--text-sm);color:var(--on-navy-muted);line-height:1.45}
+.stats dl>div{border-top:1px solid rgba(0,0,0,.18);padding-top:1rem}
+.stats dt{font-family:var(--font-display);font-weight:600;font-size:clamp(2rem,1.5rem + 1.8vw,3rem);line-height:1;margin-bottom:.5rem;color:#000;white-space:nowrap}
+.stats dd{margin:0;font-size:var(--text-sm);color:#3d3d3d;line-height:1.45}
+.reel{position:relative;display:inline-block;overflow:hidden;height:1.1em;vertical-align:top;margin-top:-.05em}
+.reel .sizer{visibility:hidden;display:block;line-height:1.1}
+.reel .strip{position:absolute;left:0;right:0;top:0;text-align:center;line-height:1.1;will-change:transform}
+.reel .strip span{display:block;height:1.1em}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 @media (max-width:980px){.stats dl{grid-template-columns:repeat(3,1fr)}}
 @media (max-width:540px){.stats dl{grid-template-columns:repeat(2,1fr)}}
 
@@ -402,5 +407,41 @@ nav a:hover{color:var(--ink)}
     <footer><span>© 2026 Jason Nutile</span><span>Cathedral City, California</span></footer>
   </div>
 </section>
+<script>
+(function(){
+  var dts=document.querySelectorAll('.stats dt');
+  if(!dts.length||!('IntersectionObserver' in window))return;
+  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  var D='0123456789',L='ABCDEFGHIJKLMNOPQRSTUVWXYZ',l=L.toLowerCase();
+  dts.forEach(function(dt){
+    var txt=dt.textContent;dt.setAttribute('aria-label',txt);
+    var vis=document.createElement('span');vis.setAttribute('aria-hidden','true');
+    var n=0;
+    for(var i=0;i<txt.length;i++){
+      var c=txt[i],pool=D.indexOf(c)>-1?D:L.indexOf(c)>-1?L:l.indexOf(c)>-1?l:null;
+      if(!pool){var t=document.createElement('span');t.textContent=c;vis.appendChild(t);continue;}
+      var reel=document.createElement('span');reel.className='reel';
+      var sz=document.createElement('span');sz.className='sizer';sz.textContent=c;reel.appendChild(sz);
+      var strip=document.createElement('span');strip.className='strip';
+      var steps=14+n*4;
+      for(var k=0;k<steps;k++){var e=document.createElement('span');e.textContent=pool[Math.floor(Math.random()*pool.length)];strip.appendChild(e);}
+      var f=document.createElement('span');f.textContent=c;strip.appendChild(f);
+      strip.dataset.steps=steps;strip.style.transform='translateY(0)';
+      reel.appendChild(strip);vis.appendChild(reel);n++;
+    }
+    dt.textContent='';dt.appendChild(vis);
+  });
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(en){
+      if(!en.isIntersecting)return;io.unobserve(en.target);
+      en.target.querySelectorAll('.strip').forEach(function(st,j){
+        st.style.transition='transform '+(1.2+j*.18)+'s cubic-bezier(.16,.84,.24,1) '+(j*.05+(+en.target.dataset.i)*.12)+'s';
+        requestAnimationFrame(function(){st.style.transform='translateY(-'+(st.dataset.steps*1.1)+'em)';});
+      });
+    });
+  },{threshold:.4});
+  dts.forEach(function(dt,i){dt.dataset.i=i;io.observe(dt);});
+})();
+</script>
 </body>
 </html>
