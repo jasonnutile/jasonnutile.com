@@ -55,15 +55,17 @@ nav a:hover{color:var(--ink)}
 
 /* hero */
 .hero{padding:clamp(3rem,8vw,6.5rem) 0 clamp(2.5rem,6vw,4.5rem)}
-.hero .wrap{display:grid;grid-template-columns:1.35fr .65fr;gap:clamp(2rem,5vw,4.5rem);align-items:end}
+.hero .wrap{display:grid;grid-template-columns:1fr;gap:clamp(2rem,5vw,3.5rem)}
+.hero h1{max-width:18ch}
 .hero h1{font-size:var(--text-hero)}
 .hero h1 em{color:var(--accent);font-style:normal}
 .hero .lede{font-size:var(--text-lg);color:var(--muted);max-width:40ch;margin:1.75rem 0 2rem;line-height:1.5}
 .hero .ctas{display:flex;gap:.75rem;flex-wrap:wrap}
 .portrait{position:relative}
-.portrait img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 20%;border-radius:var(--radius);filter:saturate(.92)}
+.portrait{margin:0}
+.portrait img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:center 35%}
 .portrait figcaption{font-size:var(--text-xs);color:var(--muted);margin-top:.75rem;display:flex;justify-content:space-between;gap:1rem}
-@media (max-width:860px){.hero .wrap{grid-template-columns:1fr}.portrait{max-width:340px}}
+@media (max-width:560px){.portrait img{aspect-ratio:4/3;object-position:42% 35%}}
 
 /* credits */
 .credits{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:1.1rem 0}
@@ -185,7 +187,7 @@ nav a:hover{color:var(--ink)}
       <li><a href="#experience">Experience</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul></nav>
-    <a class="btn btn-primary" href="Jason-Nutile-Resume-Brand-Content-Director.pdf" download>Resume</a>
+    <a class="btn btn-primary" href="Jason-Nutile-Resume-Brand-Content-Director.pdf" target="_blank" rel="noopener">Resume</a>
   </div>
 </header>
 
@@ -198,12 +200,12 @@ nav a:hover{color:var(--ink)}
       <p class="lede">More than 25 years of writing, producing and leading brand work, from Wheel of Fortune and Jeopardy! promos and Promax Gold–winning FOX campaigns to full rebrands, TV launches and content engines that moved real numbers.</p>
       <div class="ctas">
         <a class="btn btn-primary" href="#work">See the work</a>
-        <a class="btn btn-ghost" href="Jason-Nutile-Resume-Brand-Content-Director.pdf" download>Download resume (PDF)</a>
+        <a class="btn btn-ghost" href="Jason-Nutile-Resume-Brand-Content-Director.pdf" target="_blank" rel="noopener">Download resume (PDF)</a>
       </div>
     </div>
     <figure class="portrait">
-      <img src="img/headshot-bw.webp" alt="Portrait of Jason Nutile in a light suit jacket">
-      <figcaption><span>Cathedral City, CA</span><span>Remote on Pacific time</span></figcaption>
+      <img src="img/studio-session.webp" width="1912" height="1080" alt="Jason Nutile laughing over a script with talent in a FOX recording booth during a Glee radio promo session">
+      <figcaption><span>In the booth at FOX, recording a Glee radio promo</span><span>Cathedral City, CA · Remote on Pacific time</span></figcaption>
     </figure>
   </div>
 </section>
@@ -400,7 +402,7 @@ nav a:hover{color:var(--ink)}
         <li><span>Phone</span><a href="tel:+13106637820">310-663-7820</a></li>
         <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/jasonnutile" target="_blank" rel="noopener">linkedin.com/in/jasonnutile</a></li>
         <li><span>Portfolio</span><a href="https://jason-nutile.format.com" target="_blank" rel="noopener">jason-nutile.format.com</a></li>
-        <li><span>Resume</span><a href="Jason-Nutile-Resume-Brand-Content-Director.pdf" download>Download PDF</a></li>
+        <li><span>Resume</span><a href="Jason-Nutile-Resume-Brand-Content-Director.pdf" target="_blank" rel="noopener">Download PDF</a></li>
       </ul>
     </div>
     <footer><span>© 2026 Jason Nutile</span><span>Cathedral City, California</span></footer>
