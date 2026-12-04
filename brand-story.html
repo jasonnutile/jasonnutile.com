@@ -196,6 +196,10 @@ nav a:hover{color:var(--ink)}
 .also b{display:block;font-size:var(--text-xs);letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:.4rem}
 .also p{color:var(--muted);font-size:var(--text-sm);margin:0;max-width:52ch}
 @media (max-width:760px){.award{grid-template-columns:1fr}.also{grid-template-columns:1fr}}
+.fox-reel{margin:clamp(-1rem,-2vw,0rem) 0 clamp(3rem,6vw,5rem)}
+.fox-reel video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#000;border:1px solid rgba(255,255,255,.12)}
+.fox-reel figcaption{margin-top:.9rem;color:var(--muted);font-size:var(--text-sm);line-height:1.5}
+.fox-reel figcaption .kicker{display:inline;margin-right:.6rem}
 </style>
 </head>
 <body>
@@ -281,6 +285,13 @@ nav a:hover{color:var(--ink)}
         <a class="more" href="https://jason-nutile.format.com/fox-broadcasting-company" target="_blank" rel="noopener">See the FOX work</a>
       </div>
     </article>
+
+    <figure class="fox-reel" aria-labelledby="fox-reel-cap">
+      <video controls preload="none" playsinline poster="img/fox-reel-poster.webp" width="1280" height="720">
+        <source src="img/fox-reel.mp4" type="video/mp4">
+      </video>
+      <figcaption id="fox-reel-cap"><span class="kicker">FOX reel · 4:30</span> Writing and audio production samples from my prime-time radio and streaming promos. Turn the sound on.</figcaption>
+    </figure>
 
     <article class="case flip">
       <div class="media"><img src="img/xclusive-site.webp" width="1600" height="900" alt="Xclusive Services old website beside the new rebranded website" decoding="async"></div>
