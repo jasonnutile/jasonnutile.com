@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Jason Nutile | Brand & Content Marketing Director</title>
-<meta name="description" content="Jason Nutile builds brands and brand voices people connect with: 25+ years from Wheel of Fortune and Jeopardy! promos at Sony and a Promax Gold at FOX to full rebrands, a TV launch and the content that keeps a brand talking.">
+<meta name="description" content="Jason Nutile builds brands and brand voices people connect with: 25+ years from Wheel of Fortune and Jeopardy! promos at Sony and a Promax Gold at FOX to full rebrands, two daytime TV launches and the content that keeps a brand talking.">
 <meta property="og:title" content="Jason Nutile | Brand & Content Marketing Director">
 <meta property="og:description" content="I build brands, and the voices that make people care.">
 <meta property="og:image" content="https://jasonnutile.com/img/headshot-bw.webp">
@@ -12,10 +12,17 @@
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://jasonnutile.com/">
-<link href="https://api.fontshare.com/v2/css?f[]=switzer@400,500,600,700&f[]=general-sans@600,700&display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/switzer-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/switzer-400.woff2" as="font" type="font/woff2" crossorigin>
 <style>
+@font-face{font-family:'Switzer';src:url('fonts/switzer-400.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Switzer';src:url('fonts/switzer-500.woff2') format('woff2');font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:'Switzer';src:url('fonts/switzer-600.woff2') format('woff2');font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:'Switzer';src:url('fonts/switzer-700.woff2') format('woff2');font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:'Switzer';src:url('fonts/switzer-600-italic.woff2') format('woff2');font-weight:600;font-style:italic;font-display:swap}
+
 :root{--bg:#000;--ink:#fff;--muted:#C9C9C9;--dim:#8A8A8A;--line:rgba(255,255,255,.14);--gold:#E7C97A;
-  --font-head:'General Sans','Switzer','Helvetica Neue',sans-serif;--font-body:'Switzer','Helvetica Neue',sans-serif;
+  --font-head:'Switzer','Helvetica Neue',Arial,sans-serif;--font-body:'Switzer','Helvetica Neue',sans-serif;
   --wrap:1200px;--gutter:clamp(1.25rem,4vw,3rem)}
 *,*::before,*::after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
@@ -38,7 +45,9 @@ nav a{text-decoration:none;color:var(--muted);white-space:nowrap}
 .about .wrap{display:grid;grid-template-columns:200px minmax(0,1fr);gap:clamp(1.5rem,3vw,2.5rem);align-items:start;max-width:calc(1120px + 2*var(--gutter))}
 .about figure{margin:0}
 .about figure img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 30%}
-.about h1{font-family:var(--font-head);font-weight:600;font-size:clamp(1.75rem,1.4rem + 1.2vw,2.5rem);line-height:1.05;letter-spacing:-.015em;margin:0 0 .9rem}
+.about .kicker{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--gold);margin:0 0 .6rem}
+.about h1{font-family:var(--font-head);font-weight:600;font-size:clamp(2rem,1.4rem + 2vw,3.1rem);line-height:1.05;letter-spacing:-.015em;margin:0 0 1rem;max-width:none}
+.about h1 em{color:var(--gold);font-style:italic;letter-spacing:-.02em}
 .about p{margin:0 0 .8rem;max-width:none;color:#ECECEC;font-size:.9688rem;line-height:1.6}
 .about .ctas{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.25rem}
 .btn{display:inline-flex;align-items:center;white-space:nowrap;min-height:44px;padding:.7rem 1.2rem;border:1px solid rgba(255,255,255,.4);font-size:.875rem;font-weight:600;letter-spacing:.02em;text-decoration:none;transition:background .2s,color .2s}
@@ -119,8 +128,9 @@ footer .social svg{width:20px;height:20px}
   <div class="wrap">
     <figure><img src="img/headshot-bw.webp" width="1140" height="1424" alt="Black-and-white portrait of Jason Nutile smiling, in a dark blazer"></figure>
     <div>
-      <h1 id="about-h">About Myself</h1>
-      <p>I build brands, and the voices that make people care. For more than 25 years I’ve written and produced the story a brand tells, then built the content that keeps telling it. I started in 1999 as the writer-producer and supervising editor of the weekly Wheel of Fortune and Jeopardy! promos at Sony, then spent 14 years at FOX in the same role for all of the network’s nightly prime-time radio and streaming promos, writing, sound designing and voice directing 600+ spots and winning a Promax Gold for copywriting.</p>
+      <p class="kicker">Brand &amp; Content Marketing Director</p>
+      <h1 id="about-h">I build brands, and <em>the voices that make people care.</em></h1>
+      <p>For more than 25 years I’ve written and produced the story a brand tells, then built the content that keeps telling it. I started in 1999 as the writer-producer and supervising editor of the weekly Wheel of Fortune and Jeopardy! promos at Sony, then spent 14 years at FOX in the same role for all of the network’s nightly prime-time radio and streaming promos, writing, sound designing and voice directing 600+ spots and winning a Promax Gold for copywriting.</p>
       <p>Since then I’ve led a full rebrand, helped shape a second, and launched two daytime TV brands: The T.D. Jakes Show, then Daily Blast Live, which I also named. Every time, the work starts with the same three questions: who are we talking to, what do we stand for, and how should we sound? That’s the work I enjoy most and do best, and it’s the job of a Content and Brand Manager or Director.</p>
       <div class="ctas">
         <a class="btn solid" href="#work">See the work</a>
