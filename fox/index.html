@@ -248,6 +248,8 @@ nav a:hover{color:var(--ink)}
 .vid video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#000;border:1px solid rgba(255,255,255,.12)}
 .hero.f h1{max-width:20ch}
 .hero.f .lede{max-width:58ch}
+.hero-vid{margin:clamp(1.5rem,3vw,2.25rem) 0 0;scroll-margin-top:90px}
+.hero-vid video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#000;border:1px solid rgba(255,255,255,.12)}
 </style>
 </head>
 <body>
@@ -269,8 +271,13 @@ nav a:hover{color:var(--ink)}
     <div>
       <p class="eyebrow">FOX Broadcasting Company · Senior Marketing Manager · 2002–2016</p>
       <h1 id="f-h">600+ Spots. One Creative Voice. <em>The No. 1 Network.</em></h1>
+      <div class="hero-vid" id="reel">
+        <video controls preload="metadata" playsinline poster="../img/fox-reel-poster.webp" width="1280" height="720" aria-label="FOX writing and audio production sample reel, 4:30">
+          <source src="../img/fox-reel.mp4" type="video/mp4">
+        </video>
+      </div>
       <p class="lede">For 14 years I helped launch 200+ FOX shows and created 600+ spots built to speak to young adults. I wrote, sound designed and voice directed every spot you’ll hear. Like the network, the voice was edgy, fun and youthful, and during my tenure FOX was the No. 1 network in prime time with adults <span style="white-space:nowrap">18–49</span> for a record eight straight seasons.</p>
-      <div class="ctas"><a class="btn btn-primary" href="#reel">Watch the reel</a><a class="btn btn-ghost" href="#cable">FOX Cable Campaign Reel</a></div>
+      <div class="ctas"><a class="btn btn-primary" href="#cable">Watch the FOX Cable Campaign Reel</a></div>
     </div>
   </div>
 </section>
@@ -289,13 +296,6 @@ nav a:hover{color:var(--ink)}
 
 <section class="vids" aria-label="Reels">
   <div class="wrap">
-    <figure class="vid" id="reel">
-      <p class="kicker">Writing / audio production sample reel · 4:30</p>
-      <h2>600+ Spots. One Creative Voice.</h2>
-      <video controls preload="none" playsinline poster="../img/fox-reel-poster.webp" width="1280" height="720">
-        <source src="../img/fox-reel.mp4" type="video/mp4">
-      </video>
-    </figure>
     <figure class="vid" id="cable">
       <p class="kicker">Various digital and traditional placements</p>
       <h2>FOX Cable Campaign Reel</h2>
