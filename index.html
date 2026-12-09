@@ -65,6 +65,7 @@ nav a{text-decoration:none;color:var(--muted);white-space:nowrap}
 .grid .lbl b{display:block;font-weight:600;font-size:.9375rem;color:#fff}
 .grid .lbl span{color:var(--muted)}
 .grid img.fit{object-fit:contain}
+@media (min-width:821px){.grid li.wide{grid-column:span 2;aspect-ratio:auto}.grid li.wide>a{position:absolute;inset:0}}
 .grid a:hover img,.grid a:focus-visible img{transform:scale(1.04)}
 .grid a:hover .lbl,.grid a:focus-visible .lbl,.grid .card .lbl{opacity:1;transform:none}
 @media (hover:none){.grid .lbl{opacity:1;transform:none;padding:1.75rem .7rem .6rem}.grid .lbl span{display:none}.grid .lbl b{font-size:.8125rem}}
@@ -149,15 +150,16 @@ footer .social svg{width:20px;height:20px}
   <div class="wrap">
     <h2 id="work-h">Selected work</h2>
     <ul class="grid">
-      <li><a href="fox/index.html"><img src="img/fox.webp" width="1400" height="787" alt="FOX collage of primetime stars"><div class="lbl"><b>FOX prime-time promos</b><span>600+ spots written, sound designed and voice directed</span></div></a></li>
+      <li class="wide"><a href="fox/index.html"><img src="img/fox.webp" width="1400" height="787" alt="FOX collage of primetime stars"><div class="lbl"><b>FOX prime-time promos</b><span>600+ spots written, sound designed and voice directed</span></div></a></li>
       <li><a href="credit-union-of-colorado/"><img class="fit" style="background:#002858" src="img/honestly-good.webp" width="1400" height="787" alt="Credit Union of Colorado 'Honestly, good.' brand mark"><div class="lbl"><b>“Honestly, good.”</b><span>An honest, slightly funny voice for 19 branches</span></div></a></li>
-      <li><a href="DBL/"><img src="img/tegna.webp" width="1400" height="787" alt="Daily Blast Live set and branding"><div class="lbl"><b>Daily Blast Live</b><span>Named the show; 77M views in 30 days; #5 of 45 daytime shows on Facebook</span></div></a></li>
+      <li><a href="DBL/"><img src="img/dbl-tile.webp" width="1280" height="1280" alt="Daily Blast Live hosts on set with the Daily Blast Live logo" loading="lazy"><div class="lbl"><b>Daily Blast Live</b><span>Named the show; 77M views in 30 days; #5 of 45 daytime shows on Facebook</span></div></a></li>
+      <li><a href="td-jakes-show/"><img src="img/tdjakes-tile.webp" width="1140" height="1140" alt="T.D. Jakes beside The T.D. Jakes Show logo" loading="lazy"><div class="lbl"><b>The T.D. Jakes Show</b><span>1M followers before the premiere; posts shared by Oprah, Mariah Carey and Denzel Washington</span></div></a></li>
       <li><a href="xclusive.html"><img src="img/xclusive-rebrand.webp" width="900" height="900" alt="Rebranded Xclusive Services logo above a team in branded uniforms"><div class="lbl"><b>Xclusive Services rebrand</b><span>One voice for 29 branches; NPS up from 59.2 to 65.4</span></div></a></li>
       <li><div class="card" role="group" aria-label="Sony Pictures Television, Wheel of Fortune and Jeopardy! promos, 1999 to 2002"><div class="type tv"><div class="t1">Wheel of Fortune</div><div class="t2">Jeopardy!</div><div class="t3">Sony · Where I found my voice · 1999–2002</div></div></div></li>
       <li><a href="food-brands/index.html" aria-label="Food brand radio spots for Domino's, Dunkin' and NatureBox"><div class="type food"><div class="t1">Domino’s · Dunkin’ · NatureBox</div><div class="t3">Radio spots in each brand’s voice</div></div><div class="lbl"><b>Food brand voices</b><span>Spots plus live-read copy points for Marc Maron’s WTF</span></div></a></li>
       <li><a href="fathom/"><img class="fit" style="background:#11703a" src="img/fathom-holiday.webp" width="1200" height="675" alt="Fathom Events Holiday Hints 2020 Edition title card"><div class="lbl"><b>Fathom Events</b><span>One newsletter to 485K fans sold 7,540 tickets</span></div></a></li>
       <li><a href="nu-marketing-partners/"><img src="img/nu/hvac.webp" width="1200" height="1200" alt="HVAC technician shaking hands with homeowners beside an AC unit, with the Nu Marketing Partners logo"><div class="lbl"><b>Nu Marketing Partners</b><span>A neighbor-to-neighbor brand for Coachella Valley service businesses</span></div></a></li>
-      <li><a href="sling/"><img src="img/sling-football.webp" width="1400" height="874" alt="Sling TV college football in-app message"><div class="lbl"><b>Sling TV</b><span>College football upgrade: 21% of 950K subscribers</span></div></a></li>
+      <li class="wide"><a href="sling/"><img src="img/sling-football.webp" width="1400" height="874" alt="Sling TV college football in-app message"><div class="lbl"><b>Sling TV</b><span>College football upgrade: 21% of 950K subscribers</span></div></a></li>
     </ul>
   </div>
 </section>
