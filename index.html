@@ -65,6 +65,7 @@ nav a{text-decoration:none;color:var(--muted);white-space:nowrap}
 .grid .lbl b{display:block;font-weight:600;font-size:.9375rem;color:#fff}
 .grid .lbl span{color:var(--muted)}
 .grid img.fit{object-fit:contain}
+.grid picture{display:contents}
 @media (min-width:821px){.grid li.wide{grid-column:span 2;aspect-ratio:auto}.grid li.wide>a{position:absolute;inset:0}}
 .grid a:hover img,.grid a:focus-visible img{transform:scale(1.04)}
 .grid a:hover .lbl,.grid a:focus-visible .lbl,.grid .card .lbl{opacity:1;transform:none}
@@ -150,7 +151,7 @@ footer .social svg{width:20px;height:20px}
   <div class="wrap">
     <h2 id="work-h">Selected work</h2>
     <ul class="grid">
-      <li class="wide"><a href="fox/index.html"><img src="img/fox.webp" width="1400" height="787" alt="FOX collage of primetime stars"><div class="lbl"><b>FOX prime-time promos</b><span>600+ spots written, sound designed and voice directed</span></div></a></li>
+      <li class="wide"><a href="fox/index.html"><picture><source media="(min-width:821px)" srcset="img/fox-wide.webp" width="2070" height="1000"><img src="img/fox.webp" width="1400" height="787" alt="FOX collage of primetime stars"></picture><div class="lbl"><b>FOX prime-time promos</b><span>600+ spots written, sound designed and voice directed</span></div></a></li>
       <li><a href="credit-union-of-colorado/"><img src="img/cu-tile.webp" width="1400" height="1400" alt="Credit Union of Colorado Honestly, good. tagline with the Credit Union of Colorado logo"><div class="lbl"><b>“Honestly, good.”</b><span>An honest, slightly funny voice for 19 branches</span></div></a></li>
       <li><a href="DBL/"><img src="img/dbl-tile.webp?v=2" width="1400" height="1400" alt="Daily Blast Live hosts in confetti with the DBL Daily Blast Live logo" loading="lazy"><div class="lbl"><b>Daily Blast Live</b><span>Named the show; 77M views in 30 days; #5 of 45 daytime shows on Facebook</span></div></a></li>
       <li><a href="td-jakes-show/"><img src="img/tdjakes-tile.webp?v=2" width="1400" height="1400" alt="T.D. Jakes on set with The T.D. Jakes Show logo" loading="lazy"><div class="lbl"><b>The T.D. Jakes Show</b><span>1M followers before the premiere; posts shared by Oprah, Mariah Carey and Denzel Washington</span></div></a></li>
