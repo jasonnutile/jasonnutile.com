@@ -304,6 +304,21 @@ button.embed{display:block;width:100%;padding:0;cursor:pointer;overflow:hidden;c
 .body{color:var(--muted);margin:0;line-height:1.55}
 .body+.body{margin-top:.9rem}
 .credit{font-size:var(--text-xs);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:1rem 0 0}
+
+/* member phases */
+.phases{padding:clamp(3rem,7vw,5rem) 0;border-top:1px solid var(--line)}
+.phases .intro{max-width:760px;margin:0 0 2.25rem}
+.phases .intro p{color:var(--muted);font-size:var(--text-lg);line-height:1.5;margin-top:1rem}
+.phase-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+.phase-grid li{background:var(--bg);padding:1.5rem 1.25rem 1.75rem;display:flex;flex-direction:column}
+.phase-grid .n{font-size:var(--text-xs);letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--accent);margin:0 0 .75rem}
+.phase-grid h3{font-size:clamp(1.25rem,1.1rem + .6vw,1.6rem);margin:0 0 .6rem}
+.phase-grid .d{color:var(--muted);margin:0 0 1.25rem}
+.phase-grid .p{margin-top:auto;font-size:var(--text-sm);color:#fff;border-top:1px solid var(--line);padding-top:.9rem}
+.phase-grid .p b{display:block;font-size:var(--text-xs);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:600;margin-bottom:.35rem}
+.phases .tie{margin:2rem 0 0;max-width:760px;color:var(--muted)}
+@media (max-width:980px){.phase-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.phase-grid{grid-template-columns:1fr}}
 </style>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://jasonnutile.com/credit-union-of-colorado/#page", "url": "https://jasonnutile.com/credit-union-of-colorado/", "name": "Credit Union of Colorado Campaigns | Jason Nutile, Brand & Content Marketing Director", "description": "The Honestly, good. brand platform, Visa Signature launch and Financial Snaps campaigns Jason Nutile built for Credit Union of Colorado’s 19 branches.", "author": {"@id": "https://jasonnutile.com/#person"}, "about": {"@id": "https://jasonnutile.com/#person"}, "isPartOf": {"@id": "https://jasonnutile.com/#website"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Jason Nutile", "item": "https://jasonnutile.com/"}, {"@type": "ListItem", "position": 2, "name": "Credit Union of Colorado Campaigns", "item": "https://jasonnutile.com/credit-union-of-colorado/"}]}, {"@type": "Person", "@id": "https://jasonnutile.com/#person", "name": "Jason Nutile", "url": "https://jasonnutile.com/", "jobTitle": "Brand & Content Marketing Director", "sameAs": ["https://www.linkedin.com/in/jasonnutile"]}, {"@type": "WebSite", "@id": "https://jasonnutile.com/#website", "url": "https://jasonnutile.com/", "name": "Jason Nutile"}]}
@@ -333,6 +348,17 @@ button.embed{display:block;width:100%;padding:0;cursor:pointer;overflow:hidden;c
   </div></div>
 </section>
 <section class="stats c" aria-label="Results"><div class="wrap"><dl><div><dt>19</dt><dd>Branches across Colorado carrying the rebrand</dd></div><div><dt>800</dt><dd>New Visa Signature cardholders in eight months</dd></div><div><dt>1,200</dt><dd>Card upgrades from the same launch</dd></div><div><dt>600K+</dt><dd>Unique YouTube views for Financial Snaps</dd></div></dl></div></section>
+<section class="phases" aria-labelledby="phases-h"><div class="wrap">
+<div class="intro"><p class="eyebrow">The member journey</p><h2 id="phases-h">Four phases of life. One honest voice.</h2>
+<p>Credit Union of Colorado mapped its members to four phases of life. That kept every message focused on where someone was, not just on the product we wanted to sell. A first-time saver and a homeowner tapping their equity needed different words, but they heard the same honest, plain-spoken voice.</p></div>
+<ol class="phase-grid">
+<li><p class="n">Phase 1</p><h3>Starting Out</h3><p class="d">Just starting to build your life and your credit.</p><p class="p"><b>What we offered</b>First checking and savings, student loans, auto loans, paying off debt</p></li>
+<li><p class="n">Phase 2</p><h3>Accumulating</h3><p class="d">Saving for family, college and a stable career.</p><p class="p"><b>What we offered</b>Home loans, auto loans, a cashback credit card, debt payoff</p></li>
+<li><p class="n">Phase 3</p><h3>Celebrating</h3><p class="d">You’ve reached a level of success and want to enjoy it.</p><p class="p"><b>What we offered</b>Travel rewards, auto and RV loans, HELOCs</p></li>
+<li><p class="n">Phase 4</p><h3>Preservation</h3><p class="d">Protecting and making the most of what you’ve built.</p><p class="p"><b>What we offered</b>HELOCs</p></li>
+</ol>
+<p class="tie">You’ll see the phases in the work below: the savings site rebrand and Financial Snaps for members starting out, the 2% cashback Signature Card for members building their lives, and “What Is a HELOC?” for members ready to put their home’s value to work.</p>
+</div></section>
 <section class="camps" id="campaigns" aria-label="Campaigns"><div class="wrap">
 <article class="camp"><div><video controls preload="none" playsinline poster="../img/cu/honestly-good.webp" width="1280" height="720" aria-label="Honestly, good. brand spot, 0:30"><source src="../img/cu/honestly-good.mp4" type="video/mp4"></video></div><div><p class="kicker">2024 Campaign Brief · Brand Platform</p><h2>“Honestly, good.”</h2><dl class="brief"><div><dt>Get</dt><dd>Potential and current CUofCO members</dd></div><div><dt>To</dt><dd>Move their money from big banks to our not-for-profit credit union, where honesty, transparency and doing good in the community are our core values</dd></div><div><dt>Who</dt><dd>Feel intimidated by the financial products we offer because of low financial literacy</dd></div><div><dt>By</dt><dd>Humorously contrasting the big-bank value system with ours, with a bolder font and color palette and a refreshing new tagline: “Honestly, good.”</dd></div></dl><p class="result">We rebranded across <b>every channel</b>, including digital ads, landing pages and branches.</p></div></article>
 <article class="camp"><div><video controls preload="none" playsinline poster="../img/cu/signature-card-ad.webp" width="1280" height="720" aria-label="Signature Card Honestly, good. Facebook ad, 0:09"><source src="../img/cu/signature-card-ad.mp4" type="video/mp4"></video></div><div><p class="kicker">2024 · Facebook Digital Ad</p><h2>Signature Card: “Honestly, good.”</h2><p class="body">The new voice in a feed: one bold claim, no fine-print tricks. “2% back. 100% of the time.” says what the card does in five words, the way a friend would tell you.</p></div></article>
