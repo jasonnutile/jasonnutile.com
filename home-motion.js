@@ -150,7 +150,7 @@
     else v.muted=!sound;
   });
   label();
-  var hear=document.createElement('button');hear.type='button';hear.className='hear';hear.textContent='Hear the FOX spot behind this sound wave';
+  var hear=document.createElement('button');hear.type='button';hear.className='hear';hear.textContent='Hear the FOX spot behind the opening sound wave';
   $('.ctas',about).insertAdjacentElement('afterend',hear);
   hear.addEventListener('click',function(){
     sound=true;label();done=-1;stop();
